@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation Confirmée</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f4f6f9; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+        .box { max-width: 500px; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); text-align: center; }
+        h1 { color: #27ae60; margin-top: 0; }
+        p { color: #7f8c8d; font-size: 1.1rem; line-height: 1.6; }
+        .btn-retour { display: inline-block; padding: 12px 25px; background-color: #3498db; color: white; text-decoration: none; border-radius: 8px; font-weight: bold; margin-top: 25px; }
+        .btn-retour:hover { background-color: #2980b9; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>✅ Réservation Réussie !</h1>
+        <p>Merci pour votre confiance. Votre demande de réservation a bien été enregistrée. Notre équipe vous contactera par e-mail très rapidement.</p>
+        <a href="{% url 'page_accueil' %}" class="btn-retour">Retour à l'accueil</a>
+    </div>
+</body>
+</html>

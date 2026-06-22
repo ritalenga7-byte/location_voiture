@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réserver votre véhicule</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f4f6f9; padding: 40px 20px; }
+        .box { max-width: 500px; margin: 0 auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        h2 { color: #2c3e50; margin-top: 0; text-align: center; }
+        label { display: block; margin: 15px 0 5px 0; color: #7f8c8d; font-weight: bold; }
+        input { width: 100%; padding: 10px; border: 1px solid #ccd1d1; border-radius: 6px; box-sizing: border-box; }
+        .btn-valider { display: block; width: 100%; padding: 12px; background-color: #27ae60; color: white; border: none; border-radius: 8px; font-weight: bold; font-size: 1.1rem; cursor: pointer; margin-top: 25px; width: 100%; }
+        .btn-valider:hover { background-color: #219653; }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2>📅 Formulaire de Réservation</h2>
+        
+        <form method="POST">
+            {% csrf_token %}
+            <label>Votre Nom complet</label>
+            <input type="text" name="nom" placeholder="Ex: Jean Dupont" required>
+
+            <label>Votre Adresse E-mail</label>
+            <input type="email" name="email" placeholder="Ex: jean.dupont@email.com" required>
+
+            <label>Date de début</label>
+            <input type="date" name="date_debut" required>
+
+            <label>Date de fin</label>
+            <input type="date" name="date_fin" required>
+
+            <button type="submit" class="btn-valider">Confirmer ma réservation</button>
+        </form>
+    </div>
+
+</body>
+</html>
